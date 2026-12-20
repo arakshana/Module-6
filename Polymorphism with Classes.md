@@ -26,7 +26,100 @@ To create two specific classes — `Beans` and `Mango`. Then, create a **generic
 ---
 
 ## 💻 Program
+```
+# Create Class Beans
+class Beans:
+  def type(self):
+    print("Vegetable")
+
+  def color(self):
+    print("Green")
+
+
+# Create Class Mango
+class Mango:
+  def type(self):
+    print("Fruit")
+
+  def color(self):
+    print("Yellow")
+
+
+# Define Generic Function
+def func(obj):
+  obj.type()
+  obj.color()
+
+
+# Create Objects
+obj_beans = Beans()
+obj_mango = Mango()
+
+# Pass objects to the generic function
+func(obj_beans)
+func(obj_mango)
+```
+## Output
+```
+Vegetable
+Green
+Fruit
+Yellow
+```
+## Result
+Here is the Python program, output, and result you can paste directly into your `Polymorphism with Classes.md` file to match your algorithm:
+
+## 💻 Program
+
+```python
+# Create Class Beans
+class Beans:
+  def type(self):
+    print("Vegetable")
+
+  def color(self):
+    print("Green")
+
+
+# Create Class Mango
+class Mango:
+  def type(self):
+    print("Fruit")
+
+  def color(self):
+    print("Yellow")
+
+
+# Define Generic Function
+def func(obj):
+  obj.type()
+  obj.color()
+
+
+# Create Objects
+obj_beans = Beans()
+obj_mango = Mango()
+
+# Pass objects to the generic function
+func(obj_beans)
+func(obj_mango)
+
+```
+
+---
 
 ## Output
 
+```
+Vegetable
+Green
+Fruit
+Yellow
+
+```
+
+---
+
 ## Result
+
+Thus, polymorphism with classes in Python was successfully demonstrated by creating the `Beans` and `Mango` classes and using a generic function `func(obj)` to invoke their `type()` and `color()` methods dynamically.
